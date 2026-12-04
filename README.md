@@ -261,6 +261,10 @@ Se accedió a https://practica2.3utilities.com y se completó el asistente de in
 - Desde phpMyAdmin (`http://<IP>:8080`, servidor `mysql`) se ve la base de datos `prestashop` con las tablas `ps_*`.
 - HTTPS-PORTAL renueva el certificado automáticamente antes de que caduque, sin ninguna intervención manual.
 
+Página principal de la tienda servida por HTTPS:
+
+![Tienda PrestaShop en https://practica2.3utilities.com](img/tienda-https.png)
+
 ---
 
 ## 3. Comandos útiles
